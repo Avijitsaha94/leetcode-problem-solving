@@ -48,6 +48,7 @@ Each problem is organized in its own directory:
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy / Failure Elimination | [TypeScript](./0134-gas-station/2_solution.ts) | [Explanation (বাংলা)](./0134-gas-station/3_explanation.md) |
 | 135 | [Candy](https://leetcode.com/problems/candy/) | Hard | Two-Pass Greedy | [TypeScript](./0135-candy/2_solution.ts) | [Explanation (বাংলা)](./0135-candy/3_explanation.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two Pointers (Boundary) | [TypeScript](./0042-trapping-rain-water/2_solution.ts) | [Explanation (বাংলা)](./0042-trapping-rain-water/3_explanation.md) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Map + Lookahead | [TypeScript](./0013-roman-to-integer/2_solution.ts) | [Explanation (বাংলা)](./0013-roman-to-integer/3_explanation.md) |
 
 ---
 
