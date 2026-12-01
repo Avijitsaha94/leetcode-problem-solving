@@ -46,6 +46,7 @@ Each problem is organized in its own directory:
 | 380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Array + Map Design | [TypeScript](./0380-insert-delete-getrandom-o1/2_solution.ts) | [Explanation (বাংলা)](./0380-insert-delete-getrandom-o1/3_explanation.md) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix & Suffix Products | [TypeScript](./0238-product-of-array-except-self/2_solution.ts) | [Explanation (বাংলা)](./0238-product-of-array-except-self/3_explanation.md) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy / Failure Elimination | [TypeScript](./0134-gas-station/2_solution.ts) | [Explanation (বাংলা)](./0134-gas-station/3_explanation.md) |
+| 135 | [Candy](https://leetcode.com/problems/candy/) | Hard | Two-Pass Greedy | [TypeScript](./0135-candy/2_solution.ts) | [Explanation (বাংলা)](./0135-candy/3_explanation.md) |
 
 ---
 
