@@ -47,6 +47,7 @@ Each problem is organized in its own directory:
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix & Suffix Products | [TypeScript](./0238-product-of-array-except-self/2_solution.ts) | [Explanation (বাংলা)](./0238-product-of-array-except-self/3_explanation.md) |
 | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy / Failure Elimination | [TypeScript](./0134-gas-station/2_solution.ts) | [Explanation (বাংলা)](./0134-gas-station/3_explanation.md) |
 | 135 | [Candy](https://leetcode.com/problems/candy/) | Hard | Two-Pass Greedy | [TypeScript](./0135-candy/2_solution.ts) | [Explanation (বাংলা)](./0135-candy/3_explanation.md) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two Pointers (Boundary) | [TypeScript](./0042-trapping-rain-water/2_solution.ts) | [Explanation (বাংলা)](./0042-trapping-rain-water/3_explanation.md) |
 
 ---
 
