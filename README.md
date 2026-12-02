@@ -54,6 +54,7 @@ Each problem is organized in its own directory:
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Reverse Traversal | [TypeScript](./0058-length-of-last-word/2_solution.ts) | [Explanation (বাংলা)](./0058-length-of-last-word/3_explanation.md) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Reverse Two-Pointers | [TypeScript](./0151-reverse-words-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0151-reverse-words-in-a-string/3_explanation.md) |
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | Ping-Pong Simulation | [TypeScript](./0006-zigzag-conversion/2_solution.ts) | [Explanation (বাংলা)](./0006-zigzag-conversion/3_explanation.md) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Sliding Window / String Matching | [TypeScript](./0028-find-the-index-of-the-first-occurrence-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0028-find-the-index-of-the-first-occurrence-in-a-string/3_explanation.md) |
 
 ---
 
