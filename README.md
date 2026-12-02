@@ -55,6 +55,7 @@ Each problem is organized in its own directory:
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Reverse Two-Pointers | [TypeScript](./0151-reverse-words-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0151-reverse-words-in-a-string/3_explanation.md) |
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | Ping-Pong Simulation | [TypeScript](./0006-zigzag-conversion/2_solution.ts) | [Explanation (বাংলা)](./0006-zigzag-conversion/3_explanation.md) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Sliding Window / String Matching | [TypeScript](./0028-find-the-index-of-the-first-occurrence-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0028-find-the-index-of-the-first-occurrence-in-a-string/3_explanation.md) |
+| 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Greedy Packing / Simulation | [TypeScript](./0068-text-justification/2_solution.ts) | [Explanation (বাংলা)](./0068-text-justification/3_explanation.md) |
 
 ---
 
