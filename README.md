@@ -52,6 +52,7 @@ Each problem is organized in its own directory:
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Greedy Lookup Table | [TypeScript](./0012-integer-to-roman/2_solution.ts) | [Explanation (বাংলা)](./0012-integer-to-roman/3_explanation.md) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Vertical Scanning | [TypeScript](./0014-longest-common-prefix/2_solution.ts) | [Explanation (বাংলা)](./0014-longest-common-prefix/3_explanation.md) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Reverse Traversal | [TypeScript](./0058-length-of-last-word/2_solution.ts) | [Explanation (বাংলা)](./0058-length-of-last-word/3_explanation.md) |
+| 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Reverse Two-Pointers | [TypeScript](./0151-reverse-words-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0151-reverse-words-in-a-string/3_explanation.md) |
 
 ---
 
