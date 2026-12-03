@@ -56,6 +56,9 @@ Each problem is organized in its own directory:
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | Ping-Pong Simulation | [TypeScript](./0006-zigzag-conversion/2_solution.ts) | [Explanation (বাংলা)](./0006-zigzag-conversion/3_explanation.md) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Sliding Window / String Matching | [TypeScript](./0028-find-the-index-of-the-first-occurrence-in-a-string/2_solution.ts) | [Explanation (বাংলা)](./0028-find-the-index-of-the-first-occurrence-in-a-string/3_explanation.md) |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Greedy Packing / Simulation | [TypeScript](./0068-text-justification/2_solution.ts) | [Explanation (বাংলা)](./0068-text-justification/3_explanation.md) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers (Opposite Ends) | [TypeScript](./0125-valid-palindrome/2_solution.ts) | [Explanation (বাংলা)](./0125-valid-palindrome/3_explanation.md) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers (Parallel) | [TypeScript](./0392-is-subsequence/2_solution.ts) | [Explanation (বাংলা)](./0392-is-subsequence/3_explanation.md) |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers (Sorted Squeeze) | [TypeScript](./0167-two-sum-ii-input-array-is-sorted/2_solution.ts) | [Explanation (বাংলা)](./0167-two-sum-ii-input-array-is-sorted/3_explanation.md) |
 
 ---
 
