@@ -59,6 +59,7 @@ Each problem is organized in its own directory:
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers (Opposite Ends) | [TypeScript](./0125-valid-palindrome/2_solution.ts) | [Explanation (বাংলা)](./0125-valid-palindrome/3_explanation.md) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers (Parallel) | [TypeScript](./0392-is-subsequence/2_solution.ts) | [Explanation (বাংলা)](./0392-is-subsequence/3_explanation.md) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers (Sorted Squeeze) | [TypeScript](./0167-two-sum-ii-input-array-is-sorted/2_solution.ts) | [Explanation (বাংলা)](./0167-two-sum-ii-input-array-is-sorted/3_explanation.md) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers (Greedy Area) | [TypeScript](./0011-container-with-most-water/2_solution.ts) | [Explanation (বাংলা)](./0011-container-with-most-water/3_explanation.md) |
 
 ---
 
