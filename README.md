@@ -61,6 +61,7 @@ Each problem is organized in its own directory:
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers (Sorted Squeeze) | [TypeScript](./0167-two-sum-ii-input-array-is-sorted/2_solution.ts) | [Explanation (বাংলা)](./0167-two-sum-ii-input-array-is-sorted/3_explanation.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers (Greedy Area) | [TypeScript](./0011-container-with-most-water/2_solution.ts) | [Explanation (বাংলা)](./0011-container-with-most-water/3_explanation.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + Two Pointers | [TypeScript](./0015-3sum/2_solution.ts) | [Explanation (বাংলা)](./0015-3sum/3_explanation.md) |
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding Window (Variable) | [TypeScript](./0209-minimum-size-subarray-sum/2_solution.ts) | [Explanation (বাংলা)](./0209-minimum-size-subarray-sum/3_explanation.md) |
 
 ---
 
