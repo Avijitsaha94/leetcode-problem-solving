@@ -63,6 +63,7 @@ Each problem is organized in its own directory:
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + Two Pointers | [TypeScript](./0015-3sum/2_solution.ts) | [Explanation (বাংলা)](./0015-3sum/3_explanation.md) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding Window (Variable) | [TypeScript](./0209-minimum-size-subarray-sum/2_solution.ts) | [Explanation (বাংলা)](./0209-minimum-size-subarray-sum/3_explanation.md) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window + Map | [TypeScript](./0003-longest-substring-without-repeating-characters/2_solution.ts) | [Explanation (বাংলা)](./0003-longest-substring-without-repeating-characters/3_explanation.md) |
+| 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Chunk Sliding Window | [TypeScript](./0030-substring-with-concatenation-of-all-words/2_solution.ts) | [Explanation (বাংলা)](./0030-substring-with-concatenation-of-all-words/3_explanation.md) |
 
 ---
 
