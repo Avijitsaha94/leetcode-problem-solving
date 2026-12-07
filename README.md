@@ -69,6 +69,7 @@ Each problem is organized in its own directory:
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Four-Boundary Simulation | [TypeScript](./0054-spiral-matrix/2_solution.ts) | [Explanation (বাংলা)](./0054-spiral-matrix/3_explanation.md) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Matrix Transpose + Reverse | [TypeScript](./0048-rotate-image/2_solution.ts) | [Explanation (বাংলা)](./0048-rotate-image/3_explanation.md) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | In-Place Matrix Markers | [TypeScript](./0073-set-matrix-zeroes/2_solution.ts) | [Explanation (বাংলা)](./0073-set-matrix-zeroes/3_explanation.md) |
+| 289 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | In-Place State Encoding | [TypeScript](./0289-game-of-life/2_solution.ts) | [Explanation (বাংলা)](./0289-game-of-life/3_explanation.md) |
 
 ---
 
