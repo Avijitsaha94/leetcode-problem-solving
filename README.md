@@ -66,6 +66,7 @@ Each problem is organized in its own directory:
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Chunk Sliding Window | [TypeScript](./0030-substring-with-concatenation-of-all-words/2_solution.ts) | [Explanation (বাংলা)](./0030-substring-with-concatenation-of-all-words/3_explanation.md) |
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Sliding Window + Counter | [TypeScript](./0076-minimum-window-substring/2_solution.ts) | [Explanation (বাংলা)](./0076-minimum-window-substring/3_explanation.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Matrix / Sub-Box Mapping | [TypeScript](./0036-valid-sudoku/2_solution.ts) | [Explanation (বাংলা)](./0036-valid-sudoku/3_explanation.md) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Four-Boundary Simulation | [TypeScript](./0054-spiral-matrix/2_solution.ts) | [Explanation (বাংলা)](./0054-spiral-matrix/3_explanation.md) |
 
 ---
 
