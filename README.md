@@ -72,6 +72,7 @@ Each problem is organized in its own directory:
 | 289 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | In-Place State Encoding | [TypeScript](./0289-game-of-life/2_solution.ts) | [Explanation (বাংলা)](./0289-game-of-life/3_explanation.md) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Frequency Array Counting | [TypeScript](./0383-ransom-note/2_solution.ts) | [Explanation (বাংলা)](./0383-ransom-note/3_explanation.md) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Bidirectional Hash Map | [TypeScript](./0205-isomorphic-strings/2_solution.ts) | [Explanation (বাংলা)](./0205-isomorphic-strings/3_explanation.md) |
+| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Bidirectional Hash Map | [TypeScript](./0290-word-pattern/2_solution.ts) | [Explanation (বাংলা)](./0290-word-pattern/3_explanation.md) |
 
 ---
 
