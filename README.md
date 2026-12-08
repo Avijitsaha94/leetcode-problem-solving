@@ -75,6 +75,7 @@ Each problem is organized in its own directory:
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Bidirectional Hash Map | [TypeScript](./0290-word-pattern/2_solution.ts) | [Explanation (বাংলা)](./0290-word-pattern/3_explanation.md) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Frequency Balance Array | [TypeScript](./0242-valid-anagram/2_solution.ts) | [Explanation (বাংলা)](./0242-valid-anagram/3_explanation.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash Map + Signature Key | [TypeScript](./0049-group-anagrams/2_solution.ts) | [Explanation (বাংলা)](./0049-group-anagrams/3_explanation.md) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Map (Complement Lookup) | [TypeScript](./0001-two-sum/2_solution.ts) | [Explanation (বাংলা)](./0001-two-sum/3_explanation.md) |
 
 ---
 
