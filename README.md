@@ -78,6 +78,7 @@ Each problem is organized in its own directory:
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Map (Complement Lookup) | [TypeScript](./0001-two-sum/2_solution.ts) | [Explanation (বাংলা)](./0001-two-sum/3_explanation.md) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [TypeScript](./0202-happy-number/2_solution.ts) | [Explanation (বাংলা)](./0202-happy-number/3_explanation.md) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window + Hash Set | [TypeScript](./0219-contains-duplicate-ii/2_solution.ts) | [Explanation (বাংলা)](./0219-contains-duplicate-ii/3_explanation.md) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash Set (Sequence Start) | [TypeScript](./0128-longest-consecutive-sequence/2_solution.ts) | [Explanation (বাংলা)](./0128-longest-consecutive-sequence/3_explanation.md) |
 
 ---
 
