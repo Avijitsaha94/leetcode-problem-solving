@@ -76,6 +76,7 @@ Each problem is organized in its own directory:
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Frequency Balance Array | [TypeScript](./0242-valid-anagram/2_solution.ts) | [Explanation (বাংলা)](./0242-valid-anagram/3_explanation.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash Map + Signature Key | [TypeScript](./0049-group-anagrams/2_solution.ts) | [Explanation (বাংলা)](./0049-group-anagrams/3_explanation.md) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Map (Complement Lookup) | [TypeScript](./0001-two-sum/2_solution.ts) | [Explanation (বাংলা)](./0001-two-sum/3_explanation.md) |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Floyd's Cycle Detection | [TypeScript](./0202-happy-number/2_solution.ts) | [Explanation (বাংলা)](./0202-happy-number/3_explanation.md) |
 
 ---
 
