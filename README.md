@@ -80,6 +80,7 @@ Each problem is organized in its own directory:
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window + Hash Set | [TypeScript](./0219-contains-duplicate-ii/2_solution.ts) | [Explanation (বাংলা)](./0219-contains-duplicate-ii/3_explanation.md) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash Set (Sequence Start) | [TypeScript](./0128-longest-consecutive-sequence/2_solution.ts) | [Explanation (বাংলা)](./0128-longest-consecutive-sequence/3_explanation.md) |
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Easy | Intervals / Streak Grouping | [TypeScript](./0228-summary-ranges/2_solution.ts) | [Explanation (বাংলা)](./0228-summary-ranges/3_explanation.md) |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Sort + Interval Merging | [TypeScript](./0056-merge-intervals/2_solution.ts) | [Explanation (বাংলা)](./0056-merge-intervals/3_explanation.md) |
 
 ---
 
