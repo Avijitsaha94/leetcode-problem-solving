@@ -82,6 +82,7 @@ Each problem is organized in its own directory:
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Easy | Intervals / Streak Grouping | [TypeScript](./0228-summary-ranges/2_solution.ts) | [Explanation (বাংলা)](./0228-summary-ranges/3_explanation.md) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Sort + Interval Merging | [TypeScript](./0056-merge-intervals/2_solution.ts) | [Explanation (বাংলা)](./0056-merge-intervals/3_explanation.md) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | 3-Phase Interval Sweep | [TypeScript](./0057-insert-interval/2_solution.ts) | [Explanation (বাংলা)](./0057-insert-interval/3_explanation.md) |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy (Sort by End) | [TypeScript](./0452-minimum-number-of-arrows-to-burst-balloons/2_solution.ts) | [Explanation (বাংলা)](./0452-minimum-number-of-arrows-to-burst-balloons/3_explanation.md) |
 
 ---
 
