@@ -81,6 +81,7 @@ Each problem is organized in its own directory:
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash Set (Sequence Start) | [TypeScript](./0128-longest-consecutive-sequence/2_solution.ts) | [Explanation (বাংলা)](./0128-longest-consecutive-sequence/3_explanation.md) |
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Easy | Intervals / Streak Grouping | [TypeScript](./0228-summary-ranges/2_solution.ts) | [Explanation (বাংলা)](./0228-summary-ranges/3_explanation.md) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Sort + Interval Merging | [TypeScript](./0056-merge-intervals/2_solution.ts) | [Explanation (বাংলা)](./0056-merge-intervals/3_explanation.md) |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | 3-Phase Interval Sweep | [TypeScript](./0057-insert-interval/2_solution.ts) | [Explanation (বাংলা)](./0057-insert-interval/3_explanation.md) |
 
 ---
 
