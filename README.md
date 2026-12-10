@@ -85,6 +85,7 @@ Each problem is organized in its own directory:
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | Greedy (Sort by End) | [TypeScript](./0452-minimum-number-of-arrows-to-burst-balloons/2_solution.ts) | [Explanation (বাংলা)](./0452-minimum-number-of-arrows-to-burst-balloons/3_explanation.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack (LIFO) | [TypeScript](./0020-valid-parentheses/2_solution.ts) | [Explanation (বাংলা)](./0020-valid-parentheses/3_explanation.md) |
 | 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Stack (Path Navigation) | [TypeScript](./0071-simplify-path/2_solution.ts) | [Explanation (বাংলা)](./0071-simplify-path/3_explanation.md) |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack (Paired Min State) | [TypeScript](./0155-min-stack/2_solution.ts) | [Explanation (বাংলা)](./0155-min-stack/3_explanation.md) |
 
 ---
 
