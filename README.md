@@ -88,6 +88,7 @@ Each problem is organized in its own directory:
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack (Paired Min State) | [TypeScript](./0155-min-stack/2_solution.ts) | [Explanation (বাংলা)](./0155-min-stack/3_explanation.md) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack (Expression Eval) | [TypeScript](./0150-evaluate-reverse-polish-notation/2_solution.ts) | [Explanation (বাংলা)](./0150-evaluate-reverse-polish-notation/3_explanation.md) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Hard | Stack (Context Saving) | [TypeScript](./0224-basic-calculator/2_solution.ts) | [Explanation (বাংলা)](./0224-basic-calculator/3_explanation.md) |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Floyd's Cycle Detection | [TypeScript](./0141-linked-list-cycle/2_solution.ts) | [Explanation (বাংলা)](./0141-linked-list-cycle/3_explanation.md) |
 
 ---
 
