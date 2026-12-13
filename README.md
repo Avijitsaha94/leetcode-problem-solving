@@ -86,6 +86,7 @@ Each problem is organized in its own directory:
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack (LIFO) | [TypeScript](./0020-valid-parentheses/2_solution.ts) | [Explanation (বাংলা)](./0020-valid-parentheses/3_explanation.md) |
 | 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Stack (Path Navigation) | [TypeScript](./0071-simplify-path/2_solution.ts) | [Explanation (বাংলা)](./0071-simplify-path/3_explanation.md) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack (Paired Min State) | [TypeScript](./0155-min-stack/2_solution.ts) | [Explanation (বাংলা)](./0155-min-stack/3_explanation.md) |
+| 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack (Expression Eval) | [TypeScript](./0150-evaluate-reverse-polish-notation/2_solution.ts) | [Explanation (বাংলা)](./0150-evaluate-reverse-polish-notation/3_explanation.md) |
 
 ---
 
