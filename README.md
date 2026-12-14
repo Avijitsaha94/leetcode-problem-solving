@@ -93,6 +93,7 @@ Each problem is organized in its own directory:
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List + Dummy Head | [TypeScript](./0021-merge-two-sorted-lists/2_solution.ts) | [Explanation (বাংলা)](./0021-merge-two-sorted-lists/3_explanation.md) |
 | 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Map Deep Copy | [TypeScript](./0138-copy-list-with-random-pointer/2_solution.ts) | [Explanation (বাংলা)](./0138-copy-list-with-random-pointer/3_explanation.md) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | One-Pass Sublist Reversal | [TypeScript](./0092-reverse-linked-list-ii/2_solution.ts) | [Explanation (বাংলা)](./0092-reverse-linked-list-ii/3_explanation.md) |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Iterative k-Group Reversal | [TypeScript](./0025-reverse-nodes-in-k-group/2_solution.ts) | [Explanation (বাংলা)](./0025-reverse-nodes-in-k-group/3_explanation.md) |
 
 ---
 
