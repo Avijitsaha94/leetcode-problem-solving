@@ -91,6 +91,7 @@ Each problem is organized in its own directory:
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Floyd's Cycle Detection | [TypeScript](./0141-linked-list-cycle/2_solution.ts) | [Explanation (বাংলা)](./0141-linked-list-cycle/3_explanation.md) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List + Dummy Head | [TypeScript](./0002-add-two-numbers/2_solution.ts) | [Explanation (বাংলা)](./0002-add-two-numbers/3_explanation.md) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List + Dummy Head | [TypeScript](./0021-merge-two-sorted-lists/2_solution.ts) | [Explanation (বাংলা)](./0021-merge-two-sorted-lists/3_explanation.md) |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Map Deep Copy | [TypeScript](./0138-copy-list-with-random-pointer/2_solution.ts) | [Explanation (বাংলা)](./0138-copy-list-with-random-pointer/3_explanation.md) |
 
 ---
 
