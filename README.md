@@ -94,6 +94,7 @@ Each problem is organized in its own directory:
 | 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash Map Deep Copy | [TypeScript](./0138-copy-list-with-random-pointer/2_solution.ts) | [Explanation (বাংলা)](./0138-copy-list-with-random-pointer/3_explanation.md) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | One-Pass Sublist Reversal | [TypeScript](./0092-reverse-linked-list-ii/2_solution.ts) | [Explanation (বাংলা)](./0092-reverse-linked-list-ii/3_explanation.md) |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Iterative k-Group Reversal | [TypeScript](./0025-reverse-nodes-in-k-group/2_solution.ts) | [Explanation (বাংলা)](./0025-reverse-nodes-in-k-group/3_explanation.md) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Fixed-Gap Two Pointers | [TypeScript](./0019-remove-nth-node-from-end-of-list/2_solution.ts) | [Explanation (বাংলা)](./0019-remove-nth-node-from-end-of-list/3_explanation.md) |
 
 ---
 
