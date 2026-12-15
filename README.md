@@ -98,6 +98,7 @@ Each problem is organized in its own directory:
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | Dummy Head + Group Bypass | [TypeScript](./0082-remove-duplicates-from-sorted-list-ii/2_solution.ts) | [Explanation (বাংলা)](./0082-remove-duplicates-from-sorted-list-ii/3_explanation.md) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Circular Ring Cut | [TypeScript](./0061-rotate-list/2_solution.ts) | [Explanation (বাংলা)](./0061-rotate-list/3_explanation.md) |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | Two-Dummy-List Partition | [TypeScript](./0086-partition-list/2_solution.ts) | [Explanation (বাংলা)](./0086-partition-list/3_explanation.md) |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Hash Map + Doubly Linked List | [TypeScript](./0146-lru-cache/2_solution.ts) | [Explanation (বাংলা)](./0146-lru-cache/3_explanation.md) |
 
 ---
 
