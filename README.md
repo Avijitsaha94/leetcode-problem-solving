@@ -97,6 +97,7 @@ Each problem is organized in its own directory:
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Fixed-Gap Two Pointers | [TypeScript](./0019-remove-nth-node-from-end-of-list/2_solution.ts) | [Explanation (বাংলা)](./0019-remove-nth-node-from-end-of-list/3_explanation.md) |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | Dummy Head + Group Bypass | [TypeScript](./0082-remove-duplicates-from-sorted-list-ii/2_solution.ts) | [Explanation (বাংলা)](./0082-remove-duplicates-from-sorted-list-ii/3_explanation.md) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Circular Ring Cut | [TypeScript](./0061-rotate-list/2_solution.ts) | [Explanation (বাংলা)](./0061-rotate-list/3_explanation.md) |
+| 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | Two-Dummy-List Partition | [TypeScript](./0086-partition-list/2_solution.ts) | [Explanation (বাংলা)](./0086-partition-list/3_explanation.md) |
 
 ---
 
