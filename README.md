@@ -103,6 +103,7 @@ Each problem is organized in its own directory:
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Dual-Tree Recursive DFS | [TypeScript](./0100-same-tree/2_solution.ts) | [Explanation (বাংলা)](./0100-same-tree/3_explanation.md) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Recursive DFS (Mirror Swap) | [TypeScript](./0226-invert-binary-tree/2_solution.ts) | [Explanation (বাংলা)](./0226-invert-binary-tree/3_explanation.md) |
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Recursive Mirror-DFS | [TypeScript](./0101-symmetric-tree/2_solution.ts) | [Explanation (বাংলা)](./0101-symmetric-tree/3_explanation.md) |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Divide & Conquer + Map | [TypeScript](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/2_solution.ts) | [Explanation (বাংলা)](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/3_explanation.md) |
 
 ---
 
