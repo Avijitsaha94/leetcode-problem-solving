@@ -99,6 +99,7 @@ Each problem is organized in its own directory:
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Circular Ring Cut | [TypeScript](./0061-rotate-list/2_solution.ts) | [Explanation (বাংলা)](./0061-rotate-list/3_explanation.md) |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | Two-Dummy-List Partition | [TypeScript](./0086-partition-list/2_solution.ts) | [Explanation (বাংলা)](./0086-partition-list/3_explanation.md) |
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | Hash Map + Doubly Linked List | [TypeScript](./0146-lru-cache/2_solution.ts) | [Explanation (বাংলা)](./0146-lru-cache/3_explanation.md) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Binary Tree / Recursive DFS | [TypeScript](./0104-maximum-depth-of-binary-tree/2_solution.ts) | [Explanation (বাংলা)](./0104-maximum-depth-of-binary-tree/3_explanation.md) |
 
 ---
 
