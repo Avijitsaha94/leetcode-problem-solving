@@ -23,26 +23,26 @@ class _Node {
 function connect(root: _Node | null): _Node | null {
   let levelStart: _Node | null = root;
 
-  while (levelStart !== null) {
+  while (levelStart != null) {
     // Dummy head to stitch together the next level as a singly linked list
     const dummy = new _Node(0);
     let tail: _Node = dummy;
     let curr: _Node | null = levelStart;
 
-    while (curr !== null) {
-      if (curr.left !== null) {
+    while (curr != null) {
+      if (curr.left != null) {
         tail.next = curr.left;
         tail = tail.next;
       }
-      if (curr.right !== null) {
+      if (curr.right != null) {
         tail.next = curr.right;
         tail = tail.next;
       }
       curr = curr.next;
     }
 
-    // Advance to the leftmost node of the newly connected next level
-    levelStart = dummy.next;
+    // Advance to the leftmost node of the newly connected next level (null or undefined stops loop)
+    levelStart = dummy.next ?? null;
   }
 
   return root;
