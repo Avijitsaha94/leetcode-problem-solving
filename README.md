@@ -105,6 +105,7 @@ Each problem is organized in its own directory:
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Recursive Mirror-DFS | [TypeScript](./0101-symmetric-tree/2_solution.ts) | [Explanation (বাংলা)](./0101-symmetric-tree/3_explanation.md) |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Divide & Conquer + Map | [TypeScript](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/2_solution.ts) | [Explanation (বাংলা)](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/3_explanation.md) |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Divide & Conquer + Map | [TypeScript](./0106-construct-binary-tree-from-inorder-and-postorder-traversal/2_solution.ts) | [Explanation (বাংলা)](./0106-construct-binary-tree-from-inorder-and-postorder-traversal/3_explanation.md) |
+| 117 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | O(1) BFS via Dummy Head | [TypeScript](./0117-populating-next-right-pointers-in-each-node-ii/2_solution.ts) | [Explanation (বাংলা)](./0117-populating-next-right-pointers-in-each-node-ii/3_explanation.md) |
 
 ---
 
