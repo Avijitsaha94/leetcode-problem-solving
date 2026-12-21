@@ -111,6 +111,7 @@ Each problem is organized in its own directory:
 | 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | Top-Down Recursive DFS | [TypeScript](./0129-sum-root-to-leaf-numbers/2_solution.ts) | [Explanation (বাংলা)](./0129-sum-root-to-leaf-numbers/3_explanation.md) |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Post-Order DFS (Arch + Gain) | [TypeScript](./0124-binary-tree-maximum-path-sum/2_solution.ts) | [Explanation (বাংলা)](./0124-binary-tree-maximum-path-sum/3_explanation.md) |
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Controlled In-Order Stack | [TypeScript](./0173-binary-search-tree-iterator/2_solution.ts) | [Explanation (বাংলা)](./0173-binary-search-tree-iterator/3_explanation.md) |
+| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Easy | Perfect-Subtree Shortcut | [TypeScript](./0222-count-complete-tree-nodes/2_solution.ts) | [Explanation (বাংলা)](./0222-count-complete-tree-nodes/3_explanation.md) |
 
 ---
 
