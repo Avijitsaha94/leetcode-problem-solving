@@ -108,6 +108,7 @@ Each problem is organized in its own directory:
 | 117 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | O(1) BFS via Dummy Head | [TypeScript](./0117-populating-next-right-pointers-in-each-node-ii/2_solution.ts) | [Explanation (বাংলা)](./0117-populating-next-right-pointers-in-each-node-ii/3_explanation.md) |
 | 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | Morris-Style Rewiring | [TypeScript](./0114-flatten-binary-tree-to-linked-list/2_solution.ts) | [Explanation (বাংলা)](./0114-flatten-binary-tree-to-linked-list/3_explanation.md) |
 | 112 | [Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Top-Down Recursive DFS | [TypeScript](./0112-path-sum/2_solution.ts) | [Explanation (বাংলা)](./0112-path-sum/3_explanation.md) |
+| 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | Top-Down Recursive DFS | [TypeScript](./0129-sum-root-to-leaf-numbers/2_solution.ts) | [Explanation (বাংলা)](./0129-sum-root-to-leaf-numbers/3_explanation.md) |
 
 ---
 
