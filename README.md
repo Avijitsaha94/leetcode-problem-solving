@@ -112,6 +112,7 @@ Each problem is organized in its own directory:
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Post-Order DFS (Arch + Gain) | [TypeScript](./0124-binary-tree-maximum-path-sum/2_solution.ts) | [Explanation (বাংলা)](./0124-binary-tree-maximum-path-sum/3_explanation.md) |
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Controlled In-Order Stack | [TypeScript](./0173-binary-search-tree-iterator/2_solution.ts) | [Explanation (বাংলা)](./0173-binary-search-tree-iterator/3_explanation.md) |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Easy | Perfect-Subtree Shortcut | [TypeScript](./0222-count-complete-tree-nodes/2_solution.ts) | [Explanation (বাংলা)](./0222-count-complete-tree-nodes/3_explanation.md) |
+| 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Bottom-Up Post-Order DFS | [TypeScript](./0236-lowest-common-ancestor-of-a-binary-tree/2_solution.ts) | [Explanation (বাংলা)](./0236-lowest-common-ancestor-of-a-binary-tree/3_explanation.md) |
 
 ---
 
