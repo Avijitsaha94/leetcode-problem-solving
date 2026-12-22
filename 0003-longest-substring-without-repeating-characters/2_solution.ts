@@ -98,3 +98,6 @@ function runTests(): void {
 }
 
 runTests();
+
+export {}; // ফাইলটিকে আলাদা TypeScript মডিউল হিসেবে রাখে, যাতে অন্য ফাইলের সাথে নাম কনফ্লিক্ট না হয়
+
