@@ -113,6 +113,7 @@ Each problem is organized in its own directory:
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Controlled In-Order Stack | [TypeScript](./0173-binary-search-tree-iterator/2_solution.ts) | [Explanation (বাংলা)](./0173-binary-search-tree-iterator/3_explanation.md) |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Easy | Perfect-Subtree Shortcut | [TypeScript](./0222-count-complete-tree-nodes/2_solution.ts) | [Explanation (বাংলা)](./0222-count-complete-tree-nodes/3_explanation.md) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Bottom-Up Post-Order DFS | [TypeScript](./0236-lowest-common-ancestor-of-a-binary-tree/2_solution.ts) | [Explanation (বাংলা)](./0236-lowest-common-ancestor-of-a-binary-tree/3_explanation.md) |
+| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Level-Order BFS | [TypeScript](./0199-binary-tree-right-side-view/2_solution.ts) | [Explanation (বাংলা)](./0199-binary-tree-right-side-view/3_explanation.md) |
 
 ---
 
