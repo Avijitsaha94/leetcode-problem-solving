@@ -1,6 +1,10 @@
 # 🚀 LeetCode Problem Solving & Pattern Mastery
 
-A systematic, junior-friendly approach to mastering Data Structures, Algorithms, and LeetCode problem patterns using **TypeScript**.
+[![Run All LeetCode Solutions](https://github.com/Avijitsaha94/leetcode-problem-solving/actions/workflows/test.yml/badge.svg)](https://github.com/Avijitsaha94/leetcode-problem-solving/actions/workflows/test.yml)
+
+A systematic, junior-friendly approach to mastering Data Structures, Algorithms, and LeetCode problem patterns using **TypeScript** with **line-by-line বাংলা explanations**.
+
+> 📖 **Quick Revision:** Check out the **[DSA Pattern Playbook (`PATTERNS.md`)](./PATTERNS.md)** to revise problems grouped by pattern!
 
 ---
 
@@ -20,10 +24,14 @@ Instead of memorizing solutions, this repository focuses on **Pattern Recognitio
 Each problem is organized in its own directory:
 
 ```text
+├── PATTERNS.md                # 12-Pattern Playbook for fast interview revision
+├── templates/                 # Standard boilerplates for new problems
+├── scripts/
+│   └── test-all.ts            # Automated test runner across all solutions
 ├── 0001-two-sum/
-│   ├── 1_problem.md          # LeetCode description, constraints & examples
-│   ├── 2_solution.ts         # TypeScript optimal solution with test cases
-│   └── 3_explanation.md      # Deep dive, pattern intuition & junior dev guide (বাংলা)
+│   ├── 1_problem.md           # LeetCode description, constraints & examples
+│   ├── 2_solution.ts          # Brute Force + Optimal TS (line-by-line বাংলা comments) + assertions
+│   └── 3_explanation.md       # Deep dive, pattern intuition & 30s interview pitch (বাংলা)
 ```
 
 ---
@@ -125,6 +133,9 @@ Each problem is organized in its own directory:
 You can run any TypeScript solution directly using Node.js:
 
 ```bash
-# Run TypeScript solution directly
-node "0088-merge-sorted-array/2_solution.ts"
+# Run a single TypeScript solution directly
+node "0001-two-sum/2_solution.ts"
+
+# Run all 85+ solutions at once
+node "scripts/test-all.ts"
 ```
