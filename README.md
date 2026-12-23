@@ -125,6 +125,7 @@ Each problem is organized in its own directory:
 | 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | Level-Order BFS | [TypeScript](./0637-average-of-levels-in-binary-tree/2_solution.ts) | [Explanation (বাংলা)](./0637-average-of-levels-in-binary-tree/3_explanation.md) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Level-Order BFS | [TypeScript](./0102-binary-tree-level-order-traversal/2_solution.ts) | [Explanation (বাংলা)](./0102-binary-tree-level-order-traversal/3_explanation.md) |
 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | Level-Order BFS (Zigzag) | [TypeScript](./0103-binary-tree-zigzag-level-order-traversal/2_solution.ts) | [Explanation (বাংলা)](./0103-binary-tree-zigzag-level-order-traversal/3_explanation.md) |
+| 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | Easy | BST In-Order Traversal | [TypeScript](./0530-minimum-absolute-difference-in-bst/2_solution.ts) | [Explanation (বাংলা)](./0530-minimum-absolute-difference-in-bst/3_explanation.md) |
 
 ---
 
