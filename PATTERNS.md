@@ -86,7 +86,7 @@ for (let right = 0; right < nums.length; right++) {
 - **কখন ব্যবহার করবেন (Clues):** Tree depth, symmetry, root-to-leaf path, LCA, tree construction, বা subtree তথ্য উপরে পাঠানো।
 - **প্রবলেম লিস্ট:**
   - Easy: [104. Max Depth](./0104-maximum-depth-of-binary-tree/), [100. Same Tree](./0100-same-tree/), [226. Invert Tree](./0226-invert-binary-tree/), [101. Symmetric Tree](./0101-symmetric-tree/), [112. Path Sum](./0112-path-sum/), [222. Count Complete Tree Nodes](./0222-count-complete-tree-nodes/), [530. Minimum Absolute Difference in BST](./0530-minimum-absolute-difference-in-bst/)
-  - Medium: [105. Construct Pre+Inorder](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/), [106. Construct In+Postorder](./0106-construct-binary-tree-from-inorder-and-postorder-traversal/), [114. Flatten Binary Tree](./0114-flatten-binary-tree-to-linked-list/), [129. Sum Root to Leaf](./0129-sum-root-to-leaf-numbers/), [173. BST Iterator](./0173-binary-search-tree-iterator/), [236. Lowest Common Ancestor](./0236-lowest-common-ancestor-of-a-binary-tree/)
+  - Medium: [105. Construct Pre+Inorder](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/), [106. Construct In+Postorder](./0106-construct-binary-tree-from-inorder-and-postorder-traversal/), [114. Flatten Binary Tree](./0114-flatten-binary-tree-to-linked-list/), [129. Sum Root to Leaf](./0129-sum-root-to-leaf-numbers/), [173. BST Iterator](./0173-binary-search-tree-iterator/), [236. Lowest Common Ancestor](./0236-lowest-common-ancestor-of-a-binary-tree/), [230. Kth Smallest in BST](./0230-kth-smallest-element-in-a-bst/)
   - Hard: [124. Binary Tree Max Path Sum](./0124-binary-tree-maximum-path-sum/)
 
 ---
