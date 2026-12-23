@@ -127,6 +127,7 @@ Each problem is organized in its own directory:
 | 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | Level-Order BFS (Zigzag) | [TypeScript](./0103-binary-tree-zigzag-level-order-traversal/2_solution.ts) | [Explanation (বাংলা)](./0103-binary-tree-zigzag-level-order-traversal/3_explanation.md) |
 | 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | Easy | BST In-Order Traversal | [TypeScript](./0530-minimum-absolute-difference-in-bst/2_solution.ts) | [Explanation (বাংলা)](./0530-minimum-absolute-difference-in-bst/3_explanation.md) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | BST In-Order (Iterative Stack) | [TypeScript](./0230-kth-smallest-element-in-a-bst/2_solution.ts) | [Explanation (বাংলা)](./0230-kth-smallest-element-in-a-bst/3_explanation.md) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | BST Range Bounds (DFS) | [TypeScript](./0098-validate-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0098-validate-binary-search-tree/3_explanation.md) |
 
 ---
 
