@@ -132,6 +132,7 @@ Each problem is organized in its own directory:
 | 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Border-First Grid DFS | [TypeScript](./0130-surrounded-regions/2_solution.ts) | [Explanation (বাংলা)](./0130-surrounded-regions/3_explanation.md) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Graph DFS + Hash Map | [TypeScript](./0133-clone-graph/2_solution.ts) | [Explanation (বাংলা)](./0133-clone-graph/3_explanation.md) |
 | 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | Weighted Graph DFS | [TypeScript](./0399-evaluate-division/2_solution.ts) | [Explanation (বাংলা)](./0399-evaluate-division/3_explanation.md) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Topological Sort (Kahn's BFS) | [TypeScript](./0207-course-schedule/2_solution.ts) | [Explanation (বাংলা)](./0207-course-schedule/3_explanation.md) |
 
 ---
 
