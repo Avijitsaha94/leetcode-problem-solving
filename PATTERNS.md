@@ -123,3 +123,10 @@ while (head < queue.length) {
 - **প্রবলেম লিস্ট:**
   - Easy: [13. Roman to Integer](./0013-roman-to-integer/), [14. Longest Common Prefix](./0014-longest-common-prefix/), [58. Length of Last Word](./0058-length-of-last-word/)
   - Medium: [189. Rotate Array](./0189-rotate-array/), [274. H-Index](./0274-h-index/), [238. Product Except Self](./0238-product-of-array-except-self/), [12. Integer to Roman](./0012-integer-to-roman/), [6. Zigzag Conversion](./0006-zigzag-conversion/)
+
+---
+
+## ১২. Graph / Grid DFS & BFS (Flood Fill)
+- **কখন ব্যবহার করবেন (Clues):** 2D গ্রিডে connected components (দ্বীপ, অঞ্চল), shortest path, বা ৪-দিক/৮-দিক ট্রাভার্সাল।
+- **প্রবলেম লিস্ট:**
+  - Medium: [200. Number of Islands](./0200-number-of-islands/)

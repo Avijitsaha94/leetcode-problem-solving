@@ -128,6 +128,7 @@ Each problem is organized in its own directory:
 | 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | Easy | BST In-Order Traversal | [TypeScript](./0530-minimum-absolute-difference-in-bst/2_solution.ts) | [Explanation (বাংলা)](./0530-minimum-absolute-difference-in-bst/3_explanation.md) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | BST In-Order (Iterative Stack) | [TypeScript](./0230-kth-smallest-element-in-a-bst/2_solution.ts) | [Explanation (বাংলা)](./0230-kth-smallest-element-in-a-bst/3_explanation.md) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | BST Range Bounds (DFS) | [TypeScript](./0098-validate-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0098-validate-binary-search-tree/3_explanation.md) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Grid DFS (Flood Fill) | [TypeScript](./0200-number-of-islands/2_solution.ts) | [Explanation (বাংলা)](./0200-number-of-islands/3_explanation.md) |
 
 ---
 
