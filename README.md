@@ -130,6 +130,7 @@ Each problem is organized in its own directory:
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | BST Range Bounds (DFS) | [TypeScript](./0098-validate-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0098-validate-binary-search-tree/3_explanation.md) |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Grid DFS (Flood Fill) | [TypeScript](./0200-number-of-islands/2_solution.ts) | [Explanation (বাংলা)](./0200-number-of-islands/3_explanation.md) |
 | 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | Border-First Grid DFS | [TypeScript](./0130-surrounded-regions/2_solution.ts) | [Explanation (বাংলা)](./0130-surrounded-regions/3_explanation.md) |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | Graph DFS + Hash Map | [TypeScript](./0133-clone-graph/2_solution.ts) | [Explanation (বাংলা)](./0133-clone-graph/3_explanation.md) |
 
 ---
 
