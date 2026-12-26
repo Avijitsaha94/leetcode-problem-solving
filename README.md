@@ -134,6 +134,7 @@ Each problem is organized in its own directory:
 | 399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division/) | Medium | Weighted Graph DFS | [TypeScript](./0399-evaluate-division/2_solution.ts) | [Explanation (বাংলা)](./0399-evaluate-division/3_explanation.md) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Topological Sort (Kahn's BFS) | [TypeScript](./0207-course-schedule/2_solution.ts) | [Explanation (বাংলা)](./0207-course-schedule/3_explanation.md) |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Topological Sort (Kahn's BFS) | [TypeScript](./0210-course-schedule-ii/2_solution.ts) | [Explanation (বাংলা)](./0210-course-schedule-ii/3_explanation.md) |
+| 909 | [Snakes and Ladders](https://leetcode.com/problems/snakes-and-ladders/) | Medium | Shortest Path BFS (Zigzag Grid) | [TypeScript](./0909-snakes-and-ladders/2_solution.ts) | [Explanation (বাংলা)](./0909-snakes-and-ladders/3_explanation.md) |
 
 ---
 
