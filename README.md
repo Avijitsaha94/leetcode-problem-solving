@@ -137,6 +137,7 @@ Each problem is organized in its own directory:
 | 909 | [Snakes and Ladders](https://leetcode.com/problems/snakes-and-ladders/) | Medium | Shortest Path BFS (Zigzag Grid) | [TypeScript](./0909-snakes-and-ladders/2_solution.ts) | [Explanation (বাংলা)](./0909-snakes-and-ladders/3_explanation.md) |
 | 433 | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | Medium | Shortest Path BFS (String State) | [TypeScript](./0433-minimum-genetic-mutation/2_solution.ts) | [Explanation (বাংলা)](./0433-minimum-genetic-mutation/3_explanation.md) |
 | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | Bidirectional BFS | [TypeScript](./0127-word-ladder/2_solution.ts) | [Explanation (বাংলা)](./0127-word-ladder/3_explanation.md) |
+| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Trie (Prefix Tree) | [TypeScript](./0208-implement-trie-prefix-tree/2_solution.ts) | [Explanation (বাংলা)](./0208-implement-trie-prefix-tree/3_explanation.md) |
 
 ---
 

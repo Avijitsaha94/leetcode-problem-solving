@@ -131,3 +131,10 @@ while (head < queue.length) {
 - **প্রবলেম লিস্ট:**
   - Medium: [200. Number of Islands](./0200-number-of-islands/), [130. Surrounded Regions](./0130-surrounded-regions/), [133. Clone Graph](./0133-clone-graph/), [399. Evaluate Division](./0399-evaluate-division/), [207. Course Schedule](./0207-course-schedule/), [210. Course Schedule II](./0210-course-schedule-ii/), [909. Snakes and Ladders](./0909-snakes-and-ladders/), [433. Minimum Genetic Mutation](./0433-minimum-genetic-mutation/)
   - Hard: [127. Word Ladder](./0127-word-ladder/)
+
+---
+
+## ১৩. Trie (Prefix Tree)
+- **কখন ব্যবহার করবেন (Clues):** Autocomplete, prefix matching (`startsWith`), বা ডিকশনারিতে দ্রুত ওয়ার্ড সার্চ।
+- **প্রবলেম লিস্ট:**
+  - Medium: [208. Implement Trie (Prefix Tree)](./0208-implement-trie-prefix-tree/)
