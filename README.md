@@ -144,6 +144,7 @@ Each problem is organized in its own directory:
 | 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking + Pruning | [TypeScript](./0077-combinations/2_solution.ts) | [Explanation (বাংলা)](./0077-combinations/3_explanation.md) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | Backtracking (`used[]`) | [TypeScript](./0046-permutations/2_solution.ts) | [Explanation (বাংলা)](./0046-permutations/3_explanation.md) |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking (Reuse + Sort) | [TypeScript](./0039-combination-sum/2_solution.ts) | [Explanation (বাংলা)](./0039-combination-sum/3_explanation.md) |
+| 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | Backtracking + O(1) Diagonal Sets | [TypeScript](./0052-n-queens-ii/2_solution.ts) | [Explanation (বাংলা)](./0052-n-queens-ii/3_explanation.md) |
 
 ---
 
