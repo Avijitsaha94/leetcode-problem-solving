@@ -140,6 +140,7 @@ Each problem is organized in its own directory:
 | 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Trie (Prefix Tree) | [TypeScript](./0208-implement-trie-prefix-tree/2_solution.ts) | [Explanation (বাংলা)](./0208-implement-trie-prefix-tree/3_explanation.md) |
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Trie + DFS Wildcard | [TypeScript](./0211-design-add-and-search-words-data-structure/2_solution.ts) | [Explanation (বাংলা)](./0211-design-add-and-search-words-data-structure/3_explanation.md) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie + Grid Backtracking | [TypeScript](./0212-word-search-ii/2_solution.ts) | [Explanation (বাংলা)](./0212-word-search-ii/3_explanation.md) |
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking (Decision Tree) | [TypeScript](./0017-letter-combinations-of-a-phone-number/2_solution.ts) | [Explanation (বাংলা)](./0017-letter-combinations-of-a-phone-number/3_explanation.md) |
 
 ---
 

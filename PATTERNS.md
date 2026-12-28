@@ -139,3 +139,10 @@ while (head < queue.length) {
 - **প্রবলেম লিস্ট:**
   - Medium: [208. Implement Trie (Prefix Tree)](./0208-implement-trie-prefix-tree/), [211. Design Add and Search Words](./0211-design-add-and-search-words-data-structure/)
   - Hard: [212. Word Search II](./0212-word-search-ii/)
+
+---
+
+## ১৪. Backtracking (Choose -> Explore -> Un-choose)
+- **কখন ব্যবহার করবেন (Clues):** "All combinations", "All permutations", "All subsets", N-Queens, বা ডিসিশন ট্রি এক্সপ্লোরেশন।
+- **প্রবলেম লিস্ট:**
+  - Medium: [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/)
