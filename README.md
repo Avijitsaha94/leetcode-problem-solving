@@ -141,6 +141,7 @@ Each problem is organized in its own directory:
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Trie + DFS Wildcard | [TypeScript](./0211-design-add-and-search-words-data-structure/2_solution.ts) | [Explanation (বাংলা)](./0211-design-add-and-search-words-data-structure/3_explanation.md) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie + Grid Backtracking | [TypeScript](./0212-word-search-ii/2_solution.ts) | [Explanation (বাংলা)](./0212-word-search-ii/3_explanation.md) |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking (Decision Tree) | [TypeScript](./0017-letter-combinations-of-a-phone-number/2_solution.ts) | [Explanation (বাংলা)](./0017-letter-combinations-of-a-phone-number/3_explanation.md) |
+| 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking + Pruning | [TypeScript](./0077-combinations/2_solution.ts) | [Explanation (বাংলা)](./0077-combinations/3_explanation.md) |
 
 ---
 
