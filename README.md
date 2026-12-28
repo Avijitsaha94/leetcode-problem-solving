@@ -143,6 +143,7 @@ Each problem is organized in its own directory:
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking (Decision Tree) | [TypeScript](./0017-letter-combinations-of-a-phone-number/2_solution.ts) | [Explanation (বাংলা)](./0017-letter-combinations-of-a-phone-number/3_explanation.md) |
 | 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking + Pruning | [TypeScript](./0077-combinations/2_solution.ts) | [Explanation (বাংলা)](./0077-combinations/3_explanation.md) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | Backtracking (`used[]`) | [TypeScript](./0046-permutations/2_solution.ts) | [Explanation (বাংলা)](./0046-permutations/3_explanation.md) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking (Reuse + Sort) | [TypeScript](./0039-combination-sum/2_solution.ts) | [Explanation (বাংলা)](./0039-combination-sum/3_explanation.md) |
 
 ---
 

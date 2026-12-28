@@ -145,4 +145,4 @@ while (head < queue.length) {
 ## ১৪. Backtracking (Choose -> Explore -> Un-choose)
 - **কখন ব্যবহার করবেন (Clues):** "All combinations", "All permutations", "All subsets", N-Queens, বা ডিসিশন ট্রি এক্সপ্লোরেশন।
 - **প্রবলেম লিস্ট:**
-  - Medium: [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/), [77. Combinations](./0077-combinations/), [46. Permutations](./0046-permutations/)
+  - Medium: [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/), [77. Combinations](./0077-combinations/), [46. Permutations](./0046-permutations/), [39. Combination Sum](./0039-combination-sum/)
