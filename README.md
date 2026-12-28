@@ -142,6 +142,7 @@ Each problem is organized in its own directory:
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie + Grid Backtracking | [TypeScript](./0212-word-search-ii/2_solution.ts) | [Explanation (বাংলা)](./0212-word-search-ii/3_explanation.md) |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking (Decision Tree) | [TypeScript](./0017-letter-combinations-of-a-phone-number/2_solution.ts) | [Explanation (বাংলা)](./0017-letter-combinations-of-a-phone-number/3_explanation.md) |
 | 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking + Pruning | [TypeScript](./0077-combinations/2_solution.ts) | [Explanation (বাংলা)](./0077-combinations/3_explanation.md) |
+| 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | Backtracking (`used[]`) | [TypeScript](./0046-permutations/2_solution.ts) | [Explanation (বাংলা)](./0046-permutations/3_explanation.md) |
 
 ---
 
