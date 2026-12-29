@@ -150,6 +150,7 @@ Each problem is organized in its own directory:
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Divide & Conquer (BST) | [TypeScript](./0108-convert-sorted-array-to-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0108-convert-sorted-array-to-binary-search-tree/3_explanation.md) |
 | 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | Divide & Conquer (Bottom-Up Merge) | [TypeScript](./0427-construct-quad-tree/2_solution.ts) | [Explanation (বাংলা)](./0427-construct-quad-tree/3_explanation.md) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List Merge Sort | [TypeScript](./0148-sort-list/2_solution.ts) | [Explanation (বাংলা)](./0148-sort-list/3_explanation.md) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Divide & Conquer Pairwise Merge | [TypeScript](./0023-merge-k-sorted-lists/2_solution.ts) | [Explanation (বাংলা)](./0023-merge-k-sorted-lists/3_explanation.md) |
 
 ---
 
