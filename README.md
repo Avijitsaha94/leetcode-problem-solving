@@ -147,6 +147,7 @@ Each problem is organized in its own directory:
 | 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | Backtracking + O(1) Diagonal Sets | [TypeScript](./0052-n-queens-ii/2_solution.ts) | [Explanation (বাংলা)](./0052-n-queens-ii/3_explanation.md) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking (2-Rule Pruning) | [TypeScript](./0022-generate-parentheses/2_solution.ts) | [Explanation (বাংলা)](./0022-generate-parentheses/3_explanation.md) |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | Grid Backtracking (In-Place DFS) | [TypeScript](./0079-word-search/2_solution.ts) | [Explanation (বাংলা)](./0079-word-search/3_explanation.md) |
+| 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Divide & Conquer (BST) | [TypeScript](./0108-convert-sorted-array-to-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0108-convert-sorted-array-to-binary-search-tree/3_explanation.md) |
 
 ---
 
