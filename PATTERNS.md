@@ -77,7 +77,7 @@ for (let right = 0; right < nums.length; right++) {
 - **কখন ব্যবহার করবেন (Clues):** Pointer rewiring, dummy head, cycle detection (fast/slow pointers), বা LRU Cache।
 - **প্রবলেম লিস্ট:**
   - Easy: [141. Linked List Cycle](./0141-linked-list-cycle/), [21. Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [202. Happy Number](./0202-happy-number/)
-  - Medium: [2. Add Two Numbers](./0002-add-two-numbers/), [138. Copy List with Random Pointer](./0138-copy-list-with-random-pointer/), [92. Reverse Linked List II](./0092-reverse-linked-list-ii/), [19. Remove Nth From End](./0019-remove-nth-node-from-end-of-list/), [82. Remove Duplicates II](./0082-remove-duplicates-from-sorted-list-ii/), [61. Rotate List](./0061-rotate-list/), [86. Partition List](./0086-partition-list/), [146. LRU Cache](./0146-lru-cache/)
+  - Medium: [2. Add Two Numbers](./0002-add-two-numbers/), [138. Copy List with Random Pointer](./0138-copy-list-with-random-pointer/), [92. Reverse Linked List II](./0092-reverse-linked-list-ii/), [19. Remove Nth From End](./0019-remove-nth-node-from-end-of-list/), [82. Remove Duplicates II](./0082-remove-duplicates-from-sorted-list-ii/), [61. Rotate List](./0061-rotate-list/), [86. Partition List](./0086-partition-list/), [146. LRU Cache](./0146-lru-cache/), [148. Sort List](./0148-sort-list/)
   - Hard: [25. Reverse Nodes in k-Group](./0025-reverse-nodes-in-k-group/)
 
 ---
