@@ -148,6 +148,7 @@ Each problem is organized in its own directory:
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking (2-Rule Pruning) | [TypeScript](./0022-generate-parentheses/2_solution.ts) | [Explanation (বাংলা)](./0022-generate-parentheses/3_explanation.md) |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | Grid Backtracking (In-Place DFS) | [TypeScript](./0079-word-search/2_solution.ts) | [Explanation (বাংলা)](./0079-word-search/3_explanation.md) |
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Divide & Conquer (BST) | [TypeScript](./0108-convert-sorted-array-to-binary-search-tree/2_solution.ts) | [Explanation (বাংলা)](./0108-convert-sorted-array-to-binary-search-tree/3_explanation.md) |
+| 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | Divide & Conquer (Bottom-Up Merge) | [TypeScript](./0427-construct-quad-tree/2_solution.ts) | [Explanation (বাংলা)](./0427-construct-quad-tree/3_explanation.md) |
 
 ---
 
