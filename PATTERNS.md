@@ -153,4 +153,4 @@ while (head < queue.length) {
 ## ১৫. Kadane's Algorithm (Dynamic Programming)
 - **কখন ব্যবহার করবেন (Clues):** Contiguous subarray-এর maximum/minimum sum (বিশেষ করে ঋণাত্মক সংখ্যা থাকলে)।
 - **প্রবলেম লিস্ট:**
-  - Medium: [53. Maximum Subarray](./0053-maximum-subarray/)
+  - Medium: [53. Maximum Subarray](./0053-maximum-subarray/), [918. Maximum Sum Circular Subarray](./0918-maximum-sum-circular-subarray/)
