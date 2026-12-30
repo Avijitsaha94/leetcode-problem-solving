@@ -151,6 +151,7 @@ Each problem is organized in its own directory:
 | 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | Divide & Conquer (Bottom-Up Merge) | [TypeScript](./0427-construct-quad-tree/2_solution.ts) | [Explanation (বাংলা)](./0427-construct-quad-tree/3_explanation.md) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List Merge Sort | [TypeScript](./0148-sort-list/2_solution.ts) | [Explanation (বাংলা)](./0148-sort-list/3_explanation.md) |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Divide & Conquer Pairwise Merge | [TypeScript](./0023-merge-k-sorted-lists/2_solution.ts) | [Explanation (বাংলা)](./0023-merge-k-sorted-lists/3_explanation.md) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's Algorithm | [TypeScript](./0053-maximum-subarray/2_solution.ts) | [Explanation (বাংলা)](./0053-maximum-subarray/3_explanation.md) |
 
 ---
 

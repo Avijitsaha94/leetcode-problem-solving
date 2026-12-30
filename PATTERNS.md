@@ -147,3 +147,10 @@ while (head < queue.length) {
 - **প্রবলেম লিস্ট:**
   - Medium: [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/), [77. Combinations](./0077-combinations/), [46. Permutations](./0046-permutations/), [39. Combination Sum](./0039-combination-sum/), [22. Generate Parentheses](./0022-generate-parentheses/), [79. Word Search](./0079-word-search/)
   - Hard: [52. N-Queens II](./0052-n-queens-ii/)
+
+---
+
+## ১৫. Kadane's Algorithm (Dynamic Programming)
+- **কখন ব্যবহার করবেন (Clues):** Contiguous subarray-এর maximum/minimum sum (বিশেষ করে ঋণাত্মক সংখ্যা থাকলে)।
+- **প্রবলেম লিস্ট:**
+  - Medium: [53. Maximum Subarray](./0053-maximum-subarray/)
