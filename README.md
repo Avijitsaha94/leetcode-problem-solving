@@ -153,6 +153,7 @@ Each problem is organized in its own directory:
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Divide & Conquer Pairwise Merge | [TypeScript](./0023-merge-k-sorted-lists/2_solution.ts) | [Explanation (বাংলা)](./0023-merge-k-sorted-lists/3_explanation.md) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's Algorithm | [TypeScript](./0053-maximum-subarray/2_solution.ts) | [Explanation (বাংলা)](./0053-maximum-subarray/3_explanation.md) |
 | 918 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | Dual Kadane's (Max & Min) | [TypeScript](./0918-maximum-sum-circular-subarray/2_solution.ts) | [Explanation (বাংলা)](./0918-maximum-sum-circular-subarray/3_explanation.md) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search (Lower Bound) | [TypeScript](./0035-search-insert-position/2_solution.ts) | [Explanation (বাংলা)](./0035-search-insert-position/3_explanation.md) |
 
 ---
 

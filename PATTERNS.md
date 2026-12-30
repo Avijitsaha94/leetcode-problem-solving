@@ -154,3 +154,10 @@ while (head < queue.length) {
 - **কখন ব্যবহার করবেন (Clues):** Contiguous subarray-এর maximum/minimum sum (বিশেষ করে ঋণাত্মক সংখ্যা থাকলে)।
 - **প্রবলেম লিস্ট:**
   - Medium: [53. Maximum Subarray](./0053-maximum-subarray/), [918. Maximum Sum Circular Subarray](./0918-maximum-sum-circular-subarray/)
+
+---
+
+## ১৬. Binary Search (O(log n))
+- **কখন ব্যবহার করবেন (Clues):** Sorted array/matrix, "O(log n) runtime", rotated sorted array, বা search space halving।
+- **প্রবলেম লিস্ট:**
+  - Easy: [35. Search Insert Position](./0035-search-insert-position/)
