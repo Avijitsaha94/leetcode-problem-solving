@@ -157,6 +157,7 @@ Each problem is organized in its own directory:
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Binary Search (Virtual 1D) | [TypeScript](./0074-search-a-2d-matrix/2_solution.ts) | [Explanation (বাংলা)](./0074-search-a-2d-matrix/3_explanation.md) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | Binary Search (Slope) | [TypeScript](./0162-find-peak-element/2_solution.ts) | [Explanation (বাংলা)](./0162-find-peak-element/3_explanation.md) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search (Rotated Half) | [TypeScript](./0033-search-in-rotated-sorted-array/2_solution.ts) | [Explanation (বাংলা)](./0033-search-in-rotated-sorted-array/3_explanation.md) |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search (First & Last) | [TypeScript](./0034-find-first-and-last-position-of-element-in-sorted-array/2_solution.ts) | [Explanation (বাংলা)](./0034-find-first-and-last-position-of-element-in-sorted-array/3_explanation.md) |
 
 ---
 
