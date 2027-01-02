@@ -161,4 +161,4 @@ while (head < queue.length) {
 - **কখন ব্যবহার করবেন (Clues):** Sorted array/matrix, "O(log n) runtime", rotated sorted array, বা search space halving।
 - **প্রবলেম লিস্ট:**
   - Easy: [35. Search Insert Position](./0035-search-insert-position/)
-  - Medium: [74. Search a 2D Matrix](./0074-search-a-2d-matrix/)
+  - Medium: [74. Search a 2D Matrix](./0074-search-a-2d-matrix/), [162. Find Peak Element](./0162-find-peak-element/)
